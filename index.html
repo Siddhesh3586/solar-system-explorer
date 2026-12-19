@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Antariksh — Solar System Explorer</title>
+<meta name="description" content="Antariksh — an interactive solar system explorer. Tap any planet to learn its story, control time, and fly through space.">
+<meta property="og:title" content="Antariksh — Solar System Explorer">
+<meta property="og:description" content="Tap a planet, control time, explore our solar system.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='18' fill='%23F6C453'/%3E%3Cellipse cx='50' cy='50' rx='44' ry='17' fill='none' stroke='%237DD3FC' stroke-width='5' transform='rotate(-18 50 50)'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div>
+    <p class="eyebrow">ANTARIKSH · अंतरिक्ष</p>
+    <h1>Solar System <span>Explorer</span></h1>
+    <p class="sub">Kisi bhi planet pe tap karo — uski kahani khulegi. Time ko tez ya dheere karo, space mein ghoomo 🚀</p>
+  </div>
+  <div class="controls">
+    <button id="pauseBtn" type="button">⏸ Ruko</button>
+    <label>Speed <input id="speed" type="range" min="0" max="100" value="30"></label>
+    <button id="labelsBtn" type="button" class="on">🏷 Naam</button>
+    <button id="orbitBtn" type="button" class="on">⭕ Orbit</button>
+  </div>
+</header>
+
+<main>
+  <section class="stage panel">
+    <canvas id="space" aria-label="Animated solar system. Use the planet buttons below to select a planet."></canvas>
+    <div class="planet-bar" id="planetBar" role="group" aria-label="Choose a planet"></div>
+  </section>
+
+  <aside class="panel info" id="info" aria-live="polite"></aside>
+
+  <section class="panel facts">
+    <h2>🌌 Space ki mazedaar baatein</h2>
+    <div class="fact-grid" id="factGrid"></div>
+    <button id="factBtn" type="button" class="primary">Ek aur fact do ✨</button>
+  </section>
+</main>
+<footer><p>Antariksh — Siddhesh ke portfolio ka ek project · Planet sizes &amp; distances visual ke liye scale kiye gaye hain, data asli hai</p></footer>
+<div class="toast" id="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>
